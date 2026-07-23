@@ -36,7 +36,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
             display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.2rem'
           }}>🚗</div>
           <div>
-            <p style={{ fontWeight: 800, fontSize: '0.95rem', color: 'white' }}>Sufyan Rent a Car</p>
+            <p style={{ fontWeight: 800, fontSize: '0.95rem', color: 'white' }}>Sufyan Rent A Car</p>
             <p style={{ fontSize: '0.7rem', color: 'var(--text-secondary)' }}>Admin Panel</p>
           </div>
         </div>

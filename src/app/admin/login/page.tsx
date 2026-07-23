@@ -45,7 +45,7 @@ export default function AdminLoginPage() {
             boxShadow: '0 0 25px rgba(212,160,23,0.3)'
           }}>🚗</div>
           <h1 className="text-xl font-bold text-white">Admin Panel</h1>
-          <p style={{ fontSize: '0.875rem', color: 'var(--text-secondary)' }}>Sufyan Rent a Car</p>
+          <p style={{ fontSize: '0.875rem', color: 'var(--text-secondary)' }}>Sufyan Rent A Car</p>
         </div>
 
         <form onSubmit={handleLogin} className="space-y-4">

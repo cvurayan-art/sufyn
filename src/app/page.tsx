@@ -94,7 +94,7 @@ export default function HomePage() {
             }}>🚗</div>
             <div>
               <h1 style={{ fontWeight: 800, fontSize: '1.1rem', lineHeight: 1.1 }} className="gold-text">
-                Sufyan Rent a Car
+                Sufyan Rent A Car
               </h1>
               <p style={{ fontSize: '0.65rem', color: 'var(--text-secondary)', letterSpacing: '0.05em' }}>
                 PREMIUM FLEET · BEST PRICES
@@ -292,7 +292,7 @@ export default function HomePage() {
       <section style={{ background: 'var(--navy-mid)', padding: '4rem 1.5rem', borderTop: '1px solid var(--border)', borderBottom: '1px solid var(--border)' }}>
         <div style={{ maxWidth: 1200, margin: '0 auto' }}>
           <div className="section-heading">
-            <h2 className="text-white">Why Choose <span className="gold-text">Sufyan Rent a Car?</span></h2>
+            <h2 className="text-white">Why Choose <span className="gold-text">Sufyan Rent A Car?</span></h2>
             <p>We go above and beyond for your peace of mind</p>
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1.5rem' }}>
@@ -362,7 +362,7 @@ export default function HomePage() {
         <div style={{ maxWidth: 1200, margin: '0 auto' }}>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '2rem', marginBottom: '2rem' }}>
             <div>
-              <h3 className="font-bold text-lg text-white mb-3 gold-text">Sufyan Rent a Car</h3>
+              <h3 className="font-bold text-lg text-white mb-3 gold-text">Sufyan Rent A Car</h3>
               <p style={{ fontSize: '0.875rem', color: 'var(--text-secondary)', lineHeight: 1.6 }}>
                 Pakistan's trusted car rental service. Premium vehicles, transparent prices, instant WhatsApp booking.
               </p>
@@ -397,7 +397,7 @@ export default function HomePage() {
           </div>
           <div style={{ borderTop: '1px solid var(--border)', paddingTop: '1.5rem', textAlign: 'center' }}>
             <p style={{ fontSize: '0.8rem', color: 'var(--text-secondary)' }}>
-              © {new Date().getFullYear()} Sufyan Rent a Car. All rights reserved.
+              © {new Date().getFullYear()} Sufyan Rent A Car. All rights reserved.
             </p>
           </div>
         </div>

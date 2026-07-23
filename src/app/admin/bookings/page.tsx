@@ -93,7 +93,7 @@ export default function AdminBookingsPage() {
 
   const whatsappLink = (b: Booking) => {
     const phone = b.customer_phone.replace(/\D/g, '')
-    const msg = `Hi ${b.customer_name}, your booking for ${(b.car as any)?.name || 'the car'} on ${b.pickup_date} has been confirmed. Thank you - Sufyan Rent a Car`
+    const msg = `Hi ${b.customer_name}, your booking for ${(b.car as any)?.name || 'the car'} on ${b.pickup_date} has been confirmed. Thank you - Sufyan Rent A Car`
     return `https://wa.me/${phone}?text=${encodeURIComponent(msg)}`
   }
 

@@ -5,12 +5,12 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Sufyan Rent a Car — Premium Car Rental in Pakistan",
+  title: "Sufyan Rent A Car — Premium Car Rental in Pakistan",
   description:
     "Rent premium cars at affordable prices. Browse our fleet of Sedan, SUV, Hatchback, and Luxury vehicles. Book online in minutes and confirm via WhatsApp.",
   keywords: "car rental Pakistan, rent a car, Sufyan rent a car, cheap car rental",
   openGraph: {
-    title: "Sufyan Rent a Car",
+    title: "Sufyan Rent A Car",
     description: "Premium car rental service in Pakistan. Book online now!",
     type: "website",
   },

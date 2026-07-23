@@ -130,7 +130,7 @@ export default function BookingModal({ car, offers, onClose }: BookingModalProps
     }
 
     const phone = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '923000000000'
-    const msg = `New Booking Request - Sufyan Rent a Car
+    const msg = `New Booking Request - Sufyan Rent A Car
 Car: ${car.name}
 Pickup Date: ${pickupDate} at ${pickupTime}
 Return Date: ${returnDate}
