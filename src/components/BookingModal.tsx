@@ -129,7 +129,7 @@ export default function BookingModal({ car, offers, onClose }: BookingModalProps
       localStorage.setItem('sufyan_bookings_v1', JSON.stringify([newBooking, ...list]))
     }
 
-    const phone = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '923000000000'
+    const phone = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '923247562262'
     const msg = `New Booking Request - Sufyan Rent A Car
 Car: ${car.name}
 Pickup Date: ${pickupDate} at ${pickupTime}

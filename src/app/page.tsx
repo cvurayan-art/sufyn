@@ -103,7 +103,7 @@ export default function HomePage() {
           </div>
           <div className="flex items-center gap-3">
             <a
-              href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '923000000000'}`}
+              href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '923247562262'}`}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-gold text-sm py-2 px-4 hidden sm:flex"
@@ -166,7 +166,7 @@ export default function HomePage() {
               <ChevronDown size={18} />
             </a>
             <a
-              href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '923000000000'}`}
+              href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '923247562262'}`}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-outline text-base"
@@ -380,7 +380,7 @@ export default function HomePage() {
               <h4 className="font-semibold text-white mb-3">Contact</h4>
               <div className="flex flex-col gap-2">
                 <a
-                  href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '923000000000'}`}
+                  href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '923247562262'}`}
                   target="_blank" rel="noopener noreferrer"
                   className="flex items-center gap-2"
                   style={{ fontSize: '0.875rem', color: 'var(--text-secondary)', textDecoration: 'none' }}
